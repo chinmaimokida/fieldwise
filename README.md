@@ -1,41 +1,203 @@
-# Fieldwise
-An interactive BSc Agriculture career roadmap for India by Chinmai Mokida.
+🌾 Fieldwise – Agriculture Career Roadmap for India
 
-## Local review
-Open index.html directly in a browser. The guides and illustrations work locally. External citations need an internet connection. Progress and bookmarks use browser storage where available.
+<p align="center">
+<a href="https://chinmaimokida.github.io/fieldwise/">
+<img src="https://img.shields.io/badge/🌱_Explore-Fieldwise-2E7D32?style=for-the-badge" alt="Explore Fieldwise">
+</a>
+</p>
 
-## GitHub Pages
-1. Extract the archive. Upload its contents to the root of your GitHub repository on the main branch. Keep index.html at the top level.
-2. In repository Settings → Pages choose Deploy from a branch, then main and / (root). Save.
-3. Open the published address shown by GitHub. Check the roadmap and a full guide.
+<p align="center">
+<strong>Discover. Compare. Plan. Grow.</strong>
+<br>
+A comprehensive agriculture career discovery platform for BSc and MSc Agriculture students in India.
+</p>
 
-No build, dependencies, API keys or server required. All site links use relative paths.
+<p align="center">
+<a href="https://chinmaimokida.github.io/fieldwise/">Live Website</a> •
+<a href="#-features">Features</a> •
+<a href="#-who-is-this-for">Who Is This For?</a> •
+<a href="#-career-opportunities">Career Opportunities</a>
+</p>
 
-[GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+🌱 About Fieldwise
 
-## Maintenance
-The illustrated choices and group memberships live in journey.js. Numeric IDs reference the order of the data array in index.html. Keep that order stable. Update the corresponding individual HTML guides and structured data when editing a profile. Review exam eligibility, recruitment examples and pay before each intake.
+Fieldwise is an independent agriculture career guidance platform designed to help students and graduates explore career opportunities after BSc Agriculture and MSc Agriculture in India.
 
-## Optional search preparation
-Run `python3 prepare-seo.py https://example.org/repository/` with your actual GitHub Pages or custom domain URL before uploading. It adds canonical and social preview tags and creates sitemap.xml. Upload the updated files and submit the live sitemap in Google Search Console. Run it again after changing domains. The site works without Python.
+From government jobs and competitive examinations to postgraduate specialisations, private-sector opportunities, research careers and agricultural entrepreneurship, Fieldwise brings multiple career pathways together in one place.
 
-## Data notes
-The lower edge of a range controls pay sorting. Public scales can span years of increments. Private listings are examples, including annualised contracts. No range means a comparable pair of figures wasn't available. Workday scenarios illustrate broad occupations and are not interviews. The role-specific eligibility and next steps are in the individual guides.
+Instead of navigating scattered information across different websites, students can explore career options, compare opportunities, understand salary ranges and plan their next steps.
 
-## Prepared address
-This copy already includes social metadata and sitemap.xml for https://chinmaimokida.github.io/fieldwise/ . Use a repository named fieldwise. Upload all files at the repository root, including share.jpg. The Share folder is a separate social kit and does not need to be published. Set a different URL with prepare-seo.py if needed.
-Use ?degree=bsc or ?degree=msc to preselect a degree. These views assume an agriculture background and include career development paths that may require training or experience.
+🎯 Our mission: Make agriculture career information more accessible, structured and actionable for students across India.
 
-## Companion tools
-Use the top bar for the personal matcher, tools, progress and regional introductions. Install from a published HTTPS site. Browser-local data does not sync across devices or across file and HTTPS origins. Sensitive resume fields stay in the open tab. The planner and examples are editorial. They are not placement predictions.
+🚀 Explore the Platform
 
-The static site works without the Community service. See the separate Community package to enable moderated questions. Never put credentials in config.js.
+Visit Fieldwise →
 
-The exam calendar is a sourced snapshot in exams-plus.js. Update its events array from official notifications as dates change. The update schedule for news is separate. Commit the hidden .github/workflows/briefing.yml with the rest of the repository (use Git if your upload skips hidden folders). Enable scheduled Actions and allow repository writes to run the PIB headline updater. It retains a dated last successful set if PIB has no matching items. On the planned Pages host the site reads the public main-branch briefing.json, so a feed update does not depend on another Pages deployment. Adjust the URL in updates.js if you rename the repository. Official PIB links and notes also work without the scheduled job.
+✨ Features
+Feature	Description
+🌾 Career Explorer	Explore 106 agriculture-related career pathways.
+🔍 Smart Search	Search careers, examinations and required skills.
+⚖️ Career Comparison	Compare different career options side by side.
+💰 Salary Insights	Explore approximate salary ranges and employment types.
+🎓 Higher Education	Discover MSc specialisations, MBA programmes and PhD opportunities.
+🏛️ Government Jobs	Explore government recruitment and competitive examination pathways.
+📚 Exam Guide	Discover relevant agriculture and general competitive examinations.
+🧭 Career Roadmap	Build a personalised career exploration roadmap.
+💾 Saved Careers	Keep track of interesting career options.
+📈 Progress Tracking	Monitor your career exploration progress.
+❓ Career Guides	Read answers to frequently asked agriculture career questions.
+🎓 Who Is This For?
 
-For deployment, publish this folder's CONTENTS at the repository root. The social images remain in the separate sharing kit. When changing the offline shell, update the cache version in sw.js.
+Fieldwise is designed for:
 
-## Coverage
-The matcher questions support English, Hindi and Telugu. Tamil and Marathi offer introductory navigation. Reports, exam resources and most descriptions are in English. The state grid is a schematic of 36 regions, not a geographic boundary map. The exam planner includes six calendar events, eight comparison syllabi, three historical cutoff examples, two UPSC Agriculture papers per year for 2020–25, and links to further archives. The college comparator has four profiles and the international explorer covers three countries. The 38-question bank is designed for short practice rather than full official mock papers. The research and interview links lead to external sources.
+BSc Agriculture students exploring career options.
+MSc Agriculture aspirants choosing their specialisation.
+Agriculture graduates looking for government jobs.
+Students preparing for ICAR-related opportunities.
+Aspirants preparing for NABARD and IBPS AFO examinations.
+Agriculture graduates interested in private-sector careers.
+Students exploring research, teaching and PhD opportunities.
+Aspiring agripreneurs interested in starting agricultural businesses.
+Students exploring careers in agribusiness, sustainability and rural development.
+💼 Career Opportunities
 
-Local checks: open index.html, choose Build my future or All tools. Resume printing and the downloadable card use browser features. To test the installed version use the public HTTPS address. Refresh once following installation before testing offline. Updates to saved progress are local and need the same browser and site address.
+Fieldwise covers a wide range of career pathways.
+
+🏛️ Government & Competitive Examinations
+NABARD Grade A
+IBPS Agriculture Field Officer (AFO)
+Regional Rural Banks
+Agricultural Officer
+Indian Forest Service
+Indian Administrative Service
+Food Corporation of India (FCI)
+Central Food Safety Officer
+Agricultural University Recruitment
+ICAR Research Opportunities
+🔬 Higher Education & Research
+MSc Agronomy
+MSc Genetics and Plant Breeding
+MSc Plant Pathology
+MSc Soil Science
+MSc Agricultural Economics
+MSc Entomology
+MSc Agricultural Extension
+MSc Horticulture
+PhD in Agricultural Sciences
+Agricultural Research Scientist
+🏢 Private Sector & Corporate Careers
+Agronomist
+Crop Input Sales Executive
+Seed Production Executive
+Agricultural Market Research Analyst
+Farm Manager
+Soil and Water Laboratory Technician
+Crop GIS Analyst
+Agricultural Drone Pilot
+Procurement and Traceability Officer
+Agricultural Quality Executive
+🌱 Entrepreneurship & Agribusiness
+Mushroom Cultivation
+Hydroponics
+Organic Farming
+Plant Nursery Business
+Vermicomposting
+Greenhouse Farming
+Dairy Farming
+Poultry Farming
+Agricultural Machinery Rental
+Agricultural Processing Enterprises
+💰 Career Comparison & Salary Insights
+
+Choosing a career involves more than looking at salary alone.
+
+Fieldwise helps students explore:
+
+Approximate annual salary ranges.
+Public-sector pay scales.
+Private-sector compensation examples.
+Employment types and job security classifications.
+Educational qualifications and eligibility.
+Different career pathways and opportunities.
+
+Important: Salary figures are indicative, not guaranteed. Actual compensation depends on recruitment notifications, location, experience, organisation and market conditions. Always verify current eligibility and vacancies with the official recruiting authority.
+
+🇮🇳 Built for Agriculture Students in India
+
+Agriculture education opens doors to opportunities across multiple sectors.
+
+Fieldwise brings together information relevant to:
+
+Indian Council of Agricultural Research (ICAR)
+Agricultural universities
+Government agriculture departments
+NABARD
+IBPS
+Banking and financial institutions
+Agricultural research organisations
+Agritech companies
+Agribusiness organisations
+Rural development institutions
+
+The platform also includes career guidance relevant to students exploring opportunities in Telangana, Andhra Pradesh and other Indian states.
+
+🧭 How to Use Fieldwise
+Explore careers: Browse the available agriculture career pathways.
+Search opportunities: Find jobs, examinations, skills and specialisations.
+Apply filters: Narrow down career options based on your interests.
+Compare careers: Evaluate salary ranges and employment types.
+Build your roadmap: Explore potential career directions.
+Save opportunities: Keep interesting careers for future reference.
+Make informed decisions: Verify official eligibility and recruitment details before applying.
+🌍 Live Demo
+
+<p align="center">
+<a href="https://chinmaimokida.github.io/fieldwise/">
+<strong>🌾 OPEN FIELDWISE – EXPLORE YOUR AGRICULTURE CAREER</strong>
+</a>
+</p>
+
+🔗 https://chinmaimokida.github.io/fieldwise/
+
+🛠️ Technology & Deployment
+
+Fieldwise is published using GitHub Pages.
+
+Hosting: GitHub Pages
+Deployment URL: https://chinmaimokida.github.io/fieldwise/
+
+The repository's implementation technologies can be documented here as the source code is verified.
+
+📌 Project Vision
+
+Agriculture is more than farming. It connects science, technology, research, business, finance, sustainability and rural development.
+
+However, students often struggle to understand the variety of career opportunities available after agriculture graduation.
+
+Fieldwise aims to bridge this information gap by creating an accessible career discovery resource.
+
+One degree. Multiple possibilities. A clearer career direction.
+
+🤝 Contributions & Feedback
+
+Suggestions, corrections and ideas that improve agriculture career awareness are welcome.
+
+If you find an issue or have suggestions for additional career pathways, consider opening an issue or submitting a contribution through GitHub.
+
+Help make agriculture career information more accessible to students.
+
+👩‍💻 Project Creator
+
+Chinmai Mokida
+
+🌐 Project: Fieldwise
+💻 GitHub: @chinmaimokida
+🔎 Topics & Keywords
+
+agriculture agriculture-careers bsc-agriculture msc-agriculture agriculture-jobs agriculture-students career-guidance career-roadmap india icar nabard ibps-afo agronomy agribusiness agriculture-exams government-jobs agriculture-education agritech agriculture-research career-explorer
+
+<p align="center">
+<strong>🌾 Fieldwise – Find Your Path in Agriculture.</strong>
+<br>
+<a href="https://chinmaimokida.github.io/fieldwise/">Explore. Compare. Plan Your Future.</a>
+</p>
